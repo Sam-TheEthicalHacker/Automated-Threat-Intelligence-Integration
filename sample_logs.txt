@@ -1,0 +1,10 @@
+User login from 192.168.1.100
+Connection to safe-site.com
+Access attempt to malicious.com
+Normal browsing activity
+Failed login from 10.0.0.5
+
+Login from 192.168.1.100
+Access to malicious.com detected
+Normal activity
+Failed login from 10.0.0.5
